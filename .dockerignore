@@ -1,0 +1,37 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Tests
+tests/
+.pytest_cache/
+
+# Docs
+*.md
+
+# Environment (never include real secrets in image)
+.env
+.env.example
+
+# SQLite (created at runtime)
+*.db
+*.sqlite3
+
+# Docker compose (not needed inside container)
+docker-compose.yml
